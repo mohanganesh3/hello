@@ -1,0 +1,10 @@
+jobs/
+.DS_Store
+__pycache__/
+materials/
+# Logs can be up to 20 GB a task and are uploaded through the portal, not kept in git. The example's two small logs are tracked on purpose.
+*/environment/data/*
+!*/environment/data/.gitkeep
+!example-task/environment/data/*
+# Where the ledger service keeps its database and logs when you run it by hand.
+var/

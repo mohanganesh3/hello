@@ -1,0 +1,2 @@
+# The portal compares fetch_datasets.py byte for byte, so git keeps its line endings LF.
+fetch_datasets.py text eol=lf

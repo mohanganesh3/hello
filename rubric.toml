@@ -1,0 +1,11 @@
+# The rubric the portal's review answers for log-inspection tasks, and that ./check-rubric.sh
+# reviews a task against. It's a placeholder for now, with one criterion that every complete task
+# passes. More criteria come as we iterate on it.
+#
+# harbor check shows the reviewing agent only each criterion's name and guidance, never its
+# description, so every rule is in the guidance. The description is for people reading this file.
+
+[[criteria]]
+name = "task_files_present"
+description = "Placeholder: whether the task folder has the files every task needs"
+guidance = "PASS if the task folder has instruction.md, task.toml, tests/test.sh and solution/solve.sh, and SUBMISSION.md beside instruction.md. FAIL if any of them is missing."

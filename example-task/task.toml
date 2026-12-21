@@ -1,0 +1,30 @@
+schema_version = "1.4"
+# The grader gets the model's copy of the service, as the model leaves it, at the same path.
+artifacts = ["/home/agent/ledger-service"]
+
+[task]
+name = "example/ledger-terminal-failures"
+version = "1.0.0"
+description = "Format example: find in a ledger service's logs why some stores' card payments fail, list the requests that failed, and fix the service."
+authors = [] # Leave blank — do not include your name or contact info.
+keywords = ["logs", "anomaly", "root-cause", "application-logs", "example"]
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 14400.0 # 4 hours. check.sh requires at least 14400.
+user = "agent"
+network_mode = "no-network" # Keeps the model offline even when a run allows hosts for agent setup.
+
+[environment]
+# No internet: install everything the system needs in environment/Dockerfile, and put every log in
+# environment/data/.
+network_mode = "no-network"
+build_timeout_sec = 1200.0
+storage_mb = 16384
+os = "linux"
+# Set CPU and memory to what working through your logs and running your system need.
+cpus = 2
+memory_mb = 4096
